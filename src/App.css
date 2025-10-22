@@ -1,0 +1,47 @@
+.App {
+  text-align: center;
+  display: block;
+  justify-items: center;
+  align-content: center;
+  height: 100vh;
+}
+
+.information {
+  margin-bottom: 50px;
+}
+
+.CreateUser {
+  width: fit-content;
+  display: block;
+}
+
+.CreateUser input {
+  margin-bottom: 20px;
+}
+
+.CreateUser button {
+  width: 100%;
+  border: none;
+  background-color: blue;
+  color: white;
+}
+
+.MyNotes {
+  display: block;
+  margin-top: 20px;
+  border: 1px solid black;
+  width: 1000px;
+}
+
+.NotesDetails {
+  display: flex;
+  gap: 30px;
+  background-color: whitesmoke;
+  justify-content: space-around;
+  padding: 10px 20px;
+  margin-top: 5px;
+}
+
+.AllNotes {
+  border: 1px solid black;
+}
